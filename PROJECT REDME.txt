@@ -1,0 +1,16 @@
+Project: UniDesk ( University Campus Query Management System)
+Course: SEL-311 Software Construction 
+Instructor: Engr. Saad Mazhar Khan
+Section: BSE-5B
+
+Group Members:
+1. Abdul Moiz (09-131242-002)
+2. Muhammad Zohaib Saqib (09-131242-072)
+
+GitHub Repository:https://github.com/moizabdul1058/SC-Project-UNI-CARE-.git
+
+Contents:
+- Problem Proposal.pdf
+- SRS Document.pdf
+- SDS Document.pdf
+- Low Fidelity Prototype
